@@ -1,0 +1,13 @@
+[
+  {
+    "id": "T-1",
+    "kind": "task",
+    "title": "Пример: записаться к врачу",
+    "bucket": "quick",
+    "status": "open",
+    "scheduled_for": null,
+    "due_time": null,
+    "defer_count": 0,
+    "notes": "Это пример, удали его"
+  }
+]
