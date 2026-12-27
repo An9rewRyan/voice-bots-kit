@@ -7,7 +7,9 @@
     "status": "open",
     "scheduled_for": null,
     "due_time": null,
+    "repeat": null,
+    "who": null,
     "defer_count": 0,
-    "notes": "Это пример, удали его"
+    "notes": "Это образец формата"
   }
 ]

@@ -7,6 +7,6 @@
       {"weight_kg": 50, "reps": 14, "is_dropset": false, "confirmed": true},
       {"weight_kg": 59, "reps": 12, "is_dropset": false, "confirmed": true}
     ],
-    "notes": "Это пример, удали его"
+    "notes": "Это образец формата"
   }
 ]
